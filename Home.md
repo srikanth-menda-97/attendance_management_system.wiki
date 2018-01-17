@@ -2,8 +2,8 @@
 
 ### **Stakeholder Identification**
 
-Faculty
-Student
+* Faculty
+* Student
 
 ### Product Backlog
 Attendance management system is a web application which is used for managing entire attendance details in efficient manner.This application mainly contains three types of modules :
