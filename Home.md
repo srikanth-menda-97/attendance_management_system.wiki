@@ -40,7 +40,7 @@ Subject, with Submit button.
 ### **Requirements**
 
 * **HTML**: Page layout will be designed in HTML.
-* **CSS **: CSS will be used for all the designing part.
+* **CSS**: CSS will be used for all the designing part.
 * **JavaScript** : All the validation tasks and animations has been developed by
 JavaScript.
 * **MySQL**: MySQL will be used as the database for the project.
