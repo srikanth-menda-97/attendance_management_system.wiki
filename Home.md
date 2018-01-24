@@ -44,7 +44,7 @@ Subject, with Submit button.
 * **JavaScript** : All the validation tasks and animations has been developed by
 JavaScript.
 * **MySQL**: MySQL will be used as the database for the project.
-* **Django**: Project will developed over django framework
+* **Django**: Project will be developed over django framework
 
 ## **Use Case Diagram**
 
