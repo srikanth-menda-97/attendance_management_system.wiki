@@ -2,6 +2,7 @@
 
 ## **Stakeholder Identification**
 
+* **Admin**: 
 * **Faculty**: The primary role of a faculty member is to add new students to their courses and mark the attendance of the students.
 * **Student**: The main role of the students is to view their attendance statistics/reports by logging into their respective accounts.
 
