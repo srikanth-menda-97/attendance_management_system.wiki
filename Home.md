@@ -15,7 +15,7 @@ Attendance management system is a web application which is used for managing ent
 This application mainly contains three types of modules :
 
 
-**ADMIN LOGIN**
+**ADMIN FEATURES**
 * Admin is having all the authority rights on both Faculty and Student.
 * Initially the application will be started by login the admin with his user id and password.
 * Admin provides default username and passwords to faculty and Students. 
@@ -26,7 +26,7 @@ Subject, with Submit button.
 * After adding Faculty his user id and password will be sent to his email so that Faculty can login to the application with that id and password.
 * Next, When Admin click on View attendance button a new web page will be displayed with total attendance information.
 
-**FACULTY LOGIN**
+**FACULTY FEATURES**
 * Initially Faculty login to the application with his user id and password, after login new web page will be appeared with View Attendance and View Reports buttons.
 * Faculty can acquire new password in case they forget their password by clicking **Forgot password feature** option. They can also change their password.
 * If Faculty click on View Attendance, another webpage will be appeared with Year, Semester, course, Branch , by selecting particular year, class, semester and branch he can view total students who belongs to particular course.
@@ -34,7 +34,7 @@ Subject, with Submit button.
 * Next, when Faculty click on View reports, reports will be generated in 3 types they are end of the day reports and weekly reports and monthly reports.
 * After clicking on View reports, a web page will appeared with attendance report of students with Year, Semester, Course, Branch .
 
-**STUDENT LOGIN**
+**STUDENT FEATURES**
 * Student will be directly login to the application with their own user id and password having Submit and Register buttons.
 * Students can acquire new password in case if they forget their password by clicking **Forgot password feature** option. They can also change their password.
 * After click on Submit button another web page will be appeared with View attendance and View reports buttons.
