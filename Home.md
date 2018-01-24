@@ -2,8 +2,8 @@
 
 ### **Stakeholder Identification**
 
-* Faculty
-* Student
+* Faculty: The primary role of a faculty member is to add new students to their courses and mark the attendance of the students.
+* Student: The main role of the students is to view their attendance statistics/reports by logging into their respective accounts.
 
 ### Product Backlog
 Attendance management system is a web application which is used for managing entire attendance details in efficient manner.This application mainly contains three types of modules :
