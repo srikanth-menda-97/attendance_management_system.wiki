@@ -15,6 +15,7 @@ Attendance management system is a web application which is used for managing ent
 Subject, with Submit button.
 * After adding Faculty his user id and password will be sent to his email so that Faculty can login to the application with that id and password.
 * Next, When Admin click on View attendance button a new web page will be displayed with total attendance information.
+
 **** FACULTY
 * Initially Faculty login to the application with his user id and password, after login new web page will be appeared with View Attendance and View Reports buttons.
 * If Faculty click on View Attendance, another webpage will be appeared with Year, Semester, course, Branch , by selecting particular year, class, semester and branch he can view total students who belongs to particular course.
