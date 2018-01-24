@@ -45,3 +45,8 @@ Subject, with Submit button.
 JavaScript.
 * **MySQL**: MySQL will be used as the database for the project.
 * **Django**: Project will developed over django framework
+
+## **Use Case Diagram**
+
+file:///home/kedar/Downloads/UseCaseDiagram.png
+
