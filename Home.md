@@ -21,6 +21,7 @@ This application mainly contains three types of modules :
 * After login to the application, new webpage will be appeared with Add Faculty and View Attendance options.
 * Admin will add faculty by giving Faculty information like Faculty name, mobile number, email,
 Subject, with Submit button.
+* Admin can also add Students enrolled in the Institute  
 * After adding Faculty his user id and password will be sent to his email so that Faculty can login to the application with that id and password.
 * Next, When Admin click on View attendance button a new web page will be displayed with total attendance information.
 
