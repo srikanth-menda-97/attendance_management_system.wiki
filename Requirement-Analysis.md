@@ -110,7 +110,7 @@ JavaScript.
 **0-level data flow diagram**'
 ![0-levelDFD](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Data%20flow%20diagrams/0-levelDFD.jpg)
 
-**1-level data flow diagrams**
+**2-level data flow diagrams**
 
 **Admin data flow diagram**
 ![AdminDFD](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Data%20flow%20diagrams/adminDFD.jpg)
