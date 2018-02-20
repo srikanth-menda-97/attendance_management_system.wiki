@@ -19,7 +19,7 @@ This application mainly contains three types of modules. The following are modul
 * Initially the application will be started by logging in the admin with his default user id and password.(1)
 * Admin can modify his userID and password.(2) 
 * Admin provides default username and passwords to faculty and Students.(3) 
-* After logging in to the application, new webpage will be appeared with Add/remove/modify Faculty, generate/modify timetable and View Attendance options.(4)
+* After logging in to the application, new web page will be appeared with Add/remove/modify Faculty, generate/modify timetable and View Attendance options.(4)
 * Admin can add/remove/modify courses of the institute by giving Faculty information like Course name, course id, Instructor with submit button.(5)
 * Admin will add faculty by giving Faculty information like Faculty name, mobile number, email,
 Subject, with Submit button.(6)
@@ -27,36 +27,42 @@ Subject, with Submit button.(6)
 * Admin can also add Students enrolled in the Institute with information like Student name, mobile number, email,
 Subject, with Submit button.(8)
 * Admin can also remove or modify a student details.(9)
-* Admin can generates or modify the time table of institute.(10) 
-* After adding Faculty and Students, his/her userId and password will be sent to his email so that they can login to the application with that id and password.(11)
-* Next, When Admin clicks on View attendance report(of faculty or student), a new web page will be displayed with total attendance information.(12)
+* Admin allots courses to faculty members.(10)
+* Admin can generates or modify the time table of institute and displays it.(11) 
+* After adding Faculty and Students, his/her userId and password will be sent to his email so that they can login to the application with that id and password.(12)
+* Next, When Admin clicks on View attendance report(of faculty or student), a new web page will be displayed with total attendance information.(13)
 * Admin can send notices/warnings to students through email or mobile.(13)
 
 
 **FACULTY FEATURES**
 * Faculty member can change their default generated password and even can acquire new password in case they forget their password by clicking **Forgot password feature** option followed by verification process by email or mobile.(1)
-* Faculty can directly login to the application with their useIid and password having Submit buttons.(2)
+* Faculty can directly login to the application with their useId and password having Submit buttons and all the faculty controlled functions will be displayed.(2)
 * Faculty can also add Students enrolled in his course.(3)
 * Faculty can also remove or modify a student details.(4)
-* If Faculty click on View Attendance, another webpage will be appeared with all the courses under his/her teaching.(5)
-* When faculty selects the course, attendance report of students with Year, Semester, Course, Branch will be displayed.(6)
+* When a Faculty member clicks on Mycourses, all the courses taught by faculty will be displayed.(3)
+* When Faculty clicks View Attendance, another web page will be appeared with all the courses under his/her teaching.(4)
+* Now when faculty selects the course and views report, attendance report of students with Year, Semester, Course, Branch will be displayed.(5)
 * Also, a Faculty can search a particular student roll number and he can view the attendance information of that student.(7)
-* When Faculty click on View reports, reports will be generated in 3 types: today's day reports, weekly reports and monthly reports.(8)
-* Faculty can manage leaves through email requests.(9)
-* Faculty can view his attendance report.(10)
-* Faculty can send notices/warnings to students through email or mobile.(11)
+* Also, a Faculty can search a particular courseId and he can view the attendance information of all students enrolled in that course.(8)
+* Attendance reports will be generated in 3 types: today's day reports, weekly reports and monthly reports.(9)
+* Faculty can manage leaves through email requests.(10)
+* Faculty can view his attendance report.(11)
+* Faculty can view institute Timetable.(12)
+* Faculty can send notices/warnings to students through email or mobile.(13)
 
 **STUDENT FEATURES**
 
 * A Student can change their default generated password and even can acquire new password in case they forget their password by clicking **Forgot password feature** option followed by verification process by email or mobile.(1)
+* Student will be directly login to the application with their own user id and password having Submit buttons all the  controlled functions will be displayed.(2)
+* When a student clicks on courses enrolled, all the enrolled courses will be displayed.(3)
+* Now, when a student selects a particular course and views report, attendance report of the student with Year, Semester, Course, Branch will be displayed.(4)
+* Attendance reports will be generated in 3 types: today's day reports, weekly reports and monthly reports.(5)
+* Student can view profiles of the Instructor/faculty members.(6)
+* Faculty can view institute Timetable.(7)
+* Student can send queries or contact faculty members through email.(8)
 
-* Student will be directly login to the application with their own user id and password having Submit buttons.(2)
-* Students can acquire new password in case if they forget their password by clicking **Forgot password feature** option. They can also change their password.
-* After click on Submit button another web page will be appeared with View attendance and View reports buttons.
-* When we click on View attendance he can retrieve only his attendance details with respect to date.
-* When Student click on View reports he can view his day, week and monthly reports.
 
-### **Requirements**
+### **Technology Requirements**
 
 * **HTML**: Page layout will be designed in HTML.
 * **CSS**: CSS will be used for all the designing part.
