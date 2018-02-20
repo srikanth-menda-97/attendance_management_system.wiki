@@ -58,7 +58,7 @@ Subject, with Submit button.(8)
 * Now, when a student selects a particular course and views report, attendance report of the student with Year, Semester, Course, Branch will be displayed.(4)
 * Attendance reports will be generated in 3 types: today's day reports, weekly reports and monthly reports.(5)
 * Student can view profiles of the Instructor/faculty members.(6)
-* Faculty can view institute Timetable.(7)
+* Student can view institute Timetable.(7)
 * Student can send queries or contact faculty members through email.(8)
 
 
