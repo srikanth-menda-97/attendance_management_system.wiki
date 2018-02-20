@@ -57,9 +57,10 @@ Subject, with Submit button.(8)
 * When a student clicks on courses enrolled, all the enrolled courses will be displayed.(3)
 * Now, when a student selects a particular course and views report, attendance report of the student with Year, Semester, Course, Branch will be displayed.(4)
 * Attendance reports will be generated in 3 types: today's day reports, weekly reports and monthly reports.(5)
-* Student can view profiles of the Instructor/faculty members.(6)
-* Student can view institute Timetable.(7)
-* Student can send queries or contact faculty members through email.(8)
+* Student can manage leaves through email requests.(6)
+* Student can view profiles of the Instructor/faculty members.(7)
+* Student can view institute Timetable.(8)
+* Student can send queries or contact faculty members through email.(9)
 
 
 ### **III. Technology Requirements**
