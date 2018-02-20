@@ -75,7 +75,7 @@ JavaScript.
 * **MySQL**: MySQL will be used as the database for the project.
 * **Django**: Project will be developed over django framework
 
-
+![Admin USeCase diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Use%20case%20Diagrams/AdminUseCaseDiagram.png)
 
 
 
