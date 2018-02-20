@@ -2,41 +2,55 @@
 
 ## **Stakeholder Identification**
 
-* **Admin**: Admin's role is to add/remove faculty or students  
+* **Admin**: Admin's role is to add/remove faculty or students to and generate timetable. 
 * **Faculty**: The primary role of a faculty member is to add/remove students in their courses and mark the attendance of the students.
 * **Student**: The main role of the students is to view their attendance statistics/reports by logging into their respective accounts.
 
 ## **Product Backlog**
-Attendance management system is a web application which is used for managing entire attendance details in an efficient manner.
-
-
+Product Backlog is simply a list of all things that needs to be done within the project.
 
 ### **Features**
 
-This application mainly contains three types of modules :
+This application mainly contains three types of modules. The following are module features with their priorities :
 
 
 **ADMIN FEATURES**
 * Admin is having all the authority rights on both Faculty and Student.
-* Initially the application will be started by login the admin with his user id and password.
-* Admin provides default username and passwords to faculty and Students. 
-* After logging in to the application, new webpage will be appeared with Add Faculty and View Attendance options.
+* Initially the application will be started by logging in the admin with his default user id and password.(1)
+* Admin can modify his userID and password.(2) 
+* Admin provides default username and passwords to faculty and Students.(3) 
+* After logging in to the application, new webpage will be appeared with Add/remove/modify Faculty, generate/modify timetable and View Attendance options.(4)
+* Admin can add/remove/modify courses of the institute by giving Faculty information like Course name, course id, Instructor with submit button.(5)
 * Admin will add faculty by giving Faculty information like Faculty name, mobile number, email,
-Subject, with Submit button.
-* Admin can also add Students enrolled in the Institute. 
-* After adding Faculty his user id and password will be sent to his email so that Faculty can login to the application with that id and password.
-* Next, When Admin click on View attendance button a new web page will be displayed with total attendance information.
+Subject, with Submit button.(6)
+* Admin can also remove or modify a faculty member details.(7)
+* Admin can also add Students enrolled in the Institute with information like Student name, mobile number, email,
+Subject, with Submit button.(8)
+* Admin can also remove or modify a student details.(9)
+* Admin can generates or modify the time table of institute.(10) 
+* After adding Faculty and Students, his/her userId and password will be sent to his email so that they can login to the application with that id and password.(11)
+* Next, When Admin clicks on View attendance report(of faculty or student), a new web page will be displayed with total attendance information.(12)
+* Admin can send notices/warnings to students through email or mobile.(13)
+
 
 **FACULTY FEATURES**
-* Initially Faculty login to the application with his user id and password, after login new web page will be appeared with View Attendance and View Reports buttons.
-* Faculty can acquire new password in case they forget their password by clicking **Forgot password feature** option. They can also change their password.
-* If Faculty click on View Attendance, another webpage will be appeared with Year, Semester, course, Branch , by selecting particular year, class, semester and branch he can view total students who belongs to particular course.
-* Then, Faculty can choose a particular student roll number and he can view the attendance information of that student.
-* Next, when Faculty click on View reports, reports will be generated in 3 types they are end of the day reports and weekly reports and monthly reports.
-* After clicking on View reports, a web page will appeared with attendance report of students with Year, Semester, Course, Branch .
+* Faculty member can change their default generated password and even can acquire new password in case they forget their password by clicking **Forgot password feature** option followed by verification process by email or mobile.(1)
+* Faculty can directly login to the application with their useIid and password having Submit buttons.(2)
+* Faculty can also add Students enrolled in his course.(3)
+* Faculty can also remove or modify a student details.(4)
+* If Faculty click on View Attendance, another webpage will be appeared with all the courses under his/her teaching.(5)
+* When faculty selects the course, attendance report of students with Year, Semester, Course, Branch will be displayed.(6)
+* Also, a Faculty can search a particular student roll number and he can view the attendance information of that student.(7)
+* When Faculty click on View reports, reports will be generated in 3 types: today's day reports, weekly reports and monthly reports.(8)
+* Faculty can manage leaves through email requests.(9)
+* Faculty can view his attendance report.(10)
+* Faculty can send notices/warnings to students through email or mobile.(11)
 
 **STUDENT FEATURES**
-* Student will be directly login to the application with their own user id and password having Submit and Register buttons.
+
+* A Student can change their default generated password and even can acquire new password in case they forget their password by clicking **Forgot password feature** option followed by verification process by email or mobile.(1)
+
+* Student will be directly login to the application with their own user id and password having Submit buttons.(2)
 * Students can acquire new password in case if they forget their password by clicking **Forgot password feature** option. They can also change their password.
 * After click on Submit button another web page will be appeared with View attendance and View reports buttons.
 * When we click on View attendance he can retrieve only his attendance details with respect to date.
