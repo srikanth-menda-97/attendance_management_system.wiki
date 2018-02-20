@@ -1,12 +1,12 @@
 # Attendance Management System
 
-## **Stakeholder Identification**
+## **I. Stakeholder Identification**
 
 * **Admin**: Admin's role is to add/remove faculty or students to and generate timetable. 
 * **Faculty**: The primary role of a faculty member is to add/remove students in their courses and mark the attendance of the students.
 * **Student**: The main role of the students is to view their attendance statistics/reports by logging into their respective accounts.
 
-## **Product Backlog**
+## **II. Product Backlog**
 Product Backlog is simply a list of all things that needs to be done within the project.
 
 ### **Features**
@@ -62,7 +62,7 @@ Subject, with Submit button.(8)
 * Student can send queries or contact faculty members through email.(8)
 
 
-### **Technology Requirements**
+### **III. Technology Requirements**
 
 * **HTML**: Page layout will be designed in HTML.
 * **CSS**: CSS will be used for all the designing part.
