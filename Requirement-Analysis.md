@@ -48,7 +48,9 @@ Subject, with Submit button.(8)
 * Faculty can manage leaves through email requests.(10)
 * Faculty can view his attendance report.(11)
 * Faculty can view institute Timetable.(12)
-* Faculty can send notices/warnings to students through email or mobile.(13)
+* Faculty can view his profile.(13)
+* Faculty can view Student profile.(14)
+* Faculty can send notices/warnings to students through email or mobile.(15)
 
 **STUDENT FEATURES**
 
@@ -59,8 +61,9 @@ Subject, with Submit button.(8)
 * Attendance reports will be generated in 3 types: today's day reports, weekly reports and monthly reports.(5)
 * Student can manage leaves through email requests.(6)
 * Student can view profiles of the Instructor/faculty members.(7)
-* Student can view institute Timetable.(8)
-* Student can send queries or contact faculty members through email.(9)
+* Student can view his profile.(8)
+* Student can view institute Timetable.(9)
+* Student can send queries or contact faculty members through email.(10)
 
 
 ### **III. Technology Requirements**
