@@ -31,7 +31,7 @@ Subject, with Submit button.(8)
 * Admin can generates or modify the time table of institute and displays it.(11) 
 * After adding Faculty and Students, his/her userId and password will be sent to his email so that they can login to the application with that id and password.(12)
 * Next, When Admin clicks on View attendance report(of faculty or student), a new web page will be displayed with total attendance information.(13)
-* Admin can send notices/warnings to students through email or mobile.(13)
+* Admin can send notices/warnings to students through email or mobile.(14)
 
 
 **FACULTY FEATURES**
