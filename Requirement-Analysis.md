@@ -84,3 +84,43 @@ JavaScript.
 
 **Student UseCase diagram**
 ![Student UseCase diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Use%20case%20Diagrams/StudentUseCaseDiagram.png)
+
+### **V. Class Diagram**
+
+![Class Diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Class%20diagram/ClassDiagram.png)
+
+### **VI. State Diagram**
+
+![State Diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/State%20diagram/System%20State%20Diagram.png)
+
+### **VI. Activity Diagrams**
+**Admin activity diagram**
+![Admin activity diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/activity%20diagrams/Admin%20activity%20diagram.jpg)
+
+**Faculty activity diagram**
+![Faculty activity diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/activity%20diagrams/Faculty%20activity%20diagram.jpg)
+
+**Student activity diagram**
+![Student activity diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/activity%20diagrams/Student%20activity%20diagram.jpg)
+
+### **VII. Sequence Diagram**
+
+![Sequence diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Sequence_diagram/SEQUENCE_DIAGRAM.jpg)
+
+### **VII. Data Flow Diagrams**
+**0-level data flow diagram**'
+![0-levelDFD](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Data%20flow%20diagrams/0-levelDFD.jpg)
+
+**Admin data flow diagram**
+![AdminDFD](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Data%20flow%20diagrams/adminDFD.jpg)
+
+**Faculty data flow diagram**
+![FacultyDFD](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Data%20flow%20diagrams/facultyDFD.jpg)
+
+**Student data flow diagram**
+![StudentDFD](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Data%20flow%20diagrams/studentDFD.jpg)
+
+### **VIII. Entity Relationship(ER) Diagram**
+
+![ER diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/ER_diagram/ERdiagram.jpg)
+
