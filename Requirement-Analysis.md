@@ -125,3 +125,7 @@ JavaScript.
 
 ![ER diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/ER_diagram/ERdiagram.jpg)
 
+### **XI. Collaboration Diagram**
+
+![Collaboration diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Collaboration%20diagram/CollaborationDiagram.jpg)
+
