@@ -87,7 +87,7 @@ JavaScript.
 
 ### **V. Class Diagram**
 
-![Class Diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Class_Diagram/ClassDiagram.png)
+![Class Diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Class%20Diagram/ClassDiagram.png)
 
 ### **VI. State Diagram**
 
