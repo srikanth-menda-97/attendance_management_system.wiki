@@ -128,5 +128,5 @@ JavaScript.
 
 ### **XI. Collaboration Diagram**
 
-![https://github.com/srikanth-menda-97/attendance_management_system/blob/master/collaboration_diagram/Collaboration_diagram.jpg)
+![Collaboration diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/collaboration_diagram/Collaboration_diagram.jpg)
 
