@@ -3,4 +3,4 @@
  
 
 **II. Component Structure Diagram**
-![Component structure Diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Component structure diagram/Component_diagram.jpg)
+![Component structure diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Component structure diagram/Component diagram.jpg)
