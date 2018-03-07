@@ -2,4 +2,4 @@
 ![Architecture Diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Architecture%20diagram/ArchitecturalContextDiagram.png)##
  
 **II. Component Structure Diagram**
-![https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Component%20diagram/Component_diagram.jpg)##
+![Component structure diagram](https://github.com/srikanth-menda-97/attendance_management_system/blob/master/Component%20diagram/Component_diagram.jpg)
